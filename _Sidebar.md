@@ -15,7 +15,7 @@
 
 
 
-**[Requirements](https://github.com/ossarioglu/SWE574-Group2/wiki)**
+**Requirements**
 
 
 ***
@@ -26,7 +26,7 @@
 
 
 
-**[Design Diagrams](https://github.com/ossarioglu/SWE574-Group2/wiki)**
+**Design Diagrams**
 
 
 ***
@@ -37,7 +37,7 @@
 
 
 
-**[Mockups](https://github.com/ossarioglu/SWE574-Group2/wiki)**
+**Mockups**
 
 
 ***
