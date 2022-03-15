@@ -20,7 +20,7 @@
 
 ***
 
- <img src="https://methods.sagepub.com/images/virtual/participant-observation-childrens-scribble-drawings-accompanying-narratives/10.4135_9781526423580-fig3.jpg" width="90" height="60"> 
+ <img src="https://t4.ftcdn.net/jpg/01/73/45/97/360_F_173459798_Jl38A9stLZfx9uXWboF7jyi05hzpFV8O.jpg" width="90" height="60"> 
 
 
 
@@ -31,7 +31,7 @@
 
 ***
 
- <img src="https://www.aych.eu/wp-content/uploads/2019/11/1.5º-10-11-ans_MARTA-RODRÍGUEZ-BENITO_page-0001.jpg" width="90" height="60"> 
+ <img src="https://previews.123rf.com/images/jroblesart/jroblesart1407/jroblesart140700036/30146145-kids-crayon-drawing-of-sunny-day-house-and-man-and-car.jpg" width="95" height="70"> 
 
 
 
