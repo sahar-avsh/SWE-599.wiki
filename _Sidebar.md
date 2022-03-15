@@ -19,3 +19,14 @@
 
 
 ***
+
+ <img src="https://methods.sagepub.com/images/virtual/participant-observation-childrens-scribble-drawings-accompanying-narratives/10.4135_9781526423580-fig3.jpg" width="90" height="60"> 
+
+
+
+
+
+**[Design Diagrams](https://github.com/ossarioglu/SWE574-Group2/wiki)**
+
+
+***
