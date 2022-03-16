@@ -44,4 +44,15 @@
 
 ***
 
+ <img src="https://static8.depositphotos.com/1278966/1043/i/950/depositphotos_10433412-stock-photo-child-drawing-family.jpg" width="95" height="70"> 
+
+
+
+
+
+**Meeting highlights**
+
+
+***
+
 
