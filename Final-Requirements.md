@@ -19,7 +19,7 @@
 
 ***
 
-* User shall be able to create learning platforms
+* User shall be able to create learning decks
 * User shall be able to set the name for the learning deck
 * User shall be able to attach all types of online resources to the deck
 * User shall be able to upload all types of resources to the deck
@@ -73,7 +73,7 @@
 * User shall be able to add description for each resource
 * User shall be able to leave comments about each resource
 * User shall be able to categorize invitees into viewer, commenter, editor
-* Viewer shall be able to only see the learning platform
+* Viewer shall be able to only see the learning deck
 * Commenter shall be able to leave comments on resources
 * Editor shall be able to add/remove resources as well as commenting
 * User shall be able to add progress for each resource such as finished, not started or percentage of progress(e.g.30%)
