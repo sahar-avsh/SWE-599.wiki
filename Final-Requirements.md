@@ -33,7 +33,7 @@
 
 * There shall be page for users to ask questions about their learning subject
 * It shall have a feature for attaching resources
-* Users shall be able to leave comments on the asked questions
+* Users shall be able to answer the asked questions
 
 
 
