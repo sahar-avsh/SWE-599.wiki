@@ -18,8 +18,8 @@
 **Requirements**
 
 * [Preliminary requirements](https://github.com/sahar-avsh/SWE-599/wiki/Preliminary-requirements)
-* [Must Have Features](https://github.com/sahar-avsh/SWE-599/wiki/Must-Have-Requirements)
-* [Good to Have Features](https://github.com/sahar-avsh/SWE-599/wiki/Good-to-Have-Requirements)
+* [Must Have requirements](https://github.com/sahar-avsh/SWE-599/wiki/Must-Have-Requirements)
+* [Good to Have requirements](https://github.com/sahar-avsh/SWE-599/wiki/Good-to-Have-Requirements)
 
 
 ***
