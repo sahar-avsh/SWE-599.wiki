@@ -4,7 +4,9 @@
 ***
 
 * User shall be able to sign up to the website
+* User shall add Name Surname Username and Password in order to Sign up
 * User shall be able to log in to the website
+* User shall enter Username and Password in order to login
 * User shall be able to create learning platforms
 * User shall be able to set the name for the learning platforms
 * User shall be able to attach all types of online resources to the platform
