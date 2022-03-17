@@ -34,6 +34,7 @@
 **UML Diagrams**
 * [Use-case diagram](https://github.com/sahar-avsh/SWE-599/wiki/Use-case-Diagram)
 * [Class diagram](https://github.com/sahar-avsh/SWE-599/wiki/Class-Diagram)
+* [Sequence diagram](https://github.com/sahar-avsh/SWE-599/wiki/Sequence-Diagrams)
 
 
 ***
