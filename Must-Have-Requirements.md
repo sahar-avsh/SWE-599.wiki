@@ -12,7 +12,7 @@
 * User shall be able to categorize the resources
 * User shall be able to invite other people to their learning platform
 
-***
+
 
 ## Q & A
 
