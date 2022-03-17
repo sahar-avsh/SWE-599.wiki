@@ -31,7 +31,7 @@
 
 
 
-**Design Diagrams**
+**UML Diagrams**
 
 
 ***
