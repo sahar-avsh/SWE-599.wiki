@@ -1,7 +1,3 @@
-# Must Have Requirements
-## User
-
-***
 
 * User shall be able to sign up to the website
 * User shall be able to log in to the website
@@ -11,23 +7,9 @@
 * User shall be able to upload all types of resources to the platform
 * User shall be able to categorize the resources
 * User shall be able to invite other people to their learning platform
-
-## Q&A Page
-
-***
-
 * There shall be page for users to ask questions about their learning subject
 * It shall have a feature for attaching resources
 * Users shall be able to leave comments on the asked questions
 
 
-
-***
-
-
-
-# Good to Have Requirements
-## User
-
-***
 
