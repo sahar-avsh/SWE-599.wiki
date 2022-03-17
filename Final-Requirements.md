@@ -20,11 +20,11 @@
 ***
 
 * User shall be able to create learning platforms
-* User shall be able to set the name for the learning platforms
-* User shall be able to attach all types of online resources to the platform
-* User shall be able to upload all types of resources to the platform
+* User shall be able to set the name for the learning deck
+* User shall be able to attach all types of online resources to the deck
+* User shall be able to upload all types of resources to the deck
 * User shall be able to categorize the resources
-* User shall be able to invite other people to their learning platform
+* User shall be able to invite other people to their deck
 
 ## Q&A Page
 
@@ -69,7 +69,7 @@
 
 ***
 
-* User shall be able to pick category from the suggested categories for their learning platform
+* User shall be able to pick category from the suggested categories for their learning deck
 * User shall be able to add description for each resource
 * User shall be able to leave comments about each resource
 * User shall be able to categorize invitees into viewer, commenter, editor
@@ -77,7 +77,7 @@
 * Commenter shall be able to leave comments on resources
 * Editor shall be able to add/remove resources as well as commenting
 * User shall be able to add progress for each resource such as finished, not started or percentage of progress(e.g.30%)
-* User shall be able to make the platform Public or Private
+* User shall be able to make the deck Public or Private
 
 
 
@@ -98,14 +98,14 @@
 ***
 
 * Main page shall have couple of boxes with the different category name(e.g.Art,Sport,Science..)
-* Inside each category shall be the most rated learning platform of that specific category displayed
+* Inside each category shall be the most rated learning deck of that specific category displayed
 * There shall be a search button to search a subject
-* The result shall be displayed based on the most platforms
-* Users shall be able to view each platform and rate them
-* Users shall be able to leave reviews for each platform
-* Users shall be able to share those platform with other users
-* The creator of each platform shall be visible 
-* The creator name of each platform shall be clickable
-* After clicking if the profile is Public, profile details and other platforms of the creator shall be able to get reviewed
+* The result shall be displayed based on the most decks
+* Users shall be able to view each deck and rate them
+* Users shall be able to leave reviews for each deck
+* Users shall be able to share those deck with other users
+* The creator of each deck shall be visible 
+* The creator name of each deck shall be clickable
+* After clicking if the profile is Public, profile details and other decks of the creator shall be able to get reviewed
 
 
