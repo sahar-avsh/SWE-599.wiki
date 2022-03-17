@@ -3,15 +3,17 @@
 
 ***
 
-* User shall be able to restart password in case of forgetting*
-* User shall be able to log in to the website
-* User shall be able to create learning platforms
-* User shall be able to set the name for the learning platforms
-* User shall be able to attach all types of online resources to the platform
-* User shall be able to upload all types of resources to the platform
-* User shall be able to categorize the resources
-* User shall be able to invite other people to their learning platform
-
+* User shall be able to restart password in case of forgetting
+* User shall have a profile page
+* User shall be able to add profile picture and bio to the profile page.
+* User shall be able to modify the profile page.
+* User shall be able to add description for each resource
+* User shall be able to leave comments about each resource
+* User shall be able to categorize invitees into viewer, commenter, editor
+* Viewer shall be able to only see the learning platform
+* Commenter shall be able to leave comments on resources
+* Editor shall be able to add/remove resources as well as commenting
+* User shall be able to add progress for each resource such as finished, not started or percentage of progress(e.g.30%)
 
 
 ## Q & A
