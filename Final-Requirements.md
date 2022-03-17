@@ -1,4 +1,4 @@
-# Final Requirements
+# Final Requirements(Must Have)
 
 ## Sign up 
 
@@ -33,3 +33,13 @@
 * There shall be page for users to ask questions about their learning subject
 * It shall have a feature for attaching resources
 * Users shall be able to leave comments on the asked questions
+
+
+
+
+***
+
+
+
+# Final Requirements(Good to Have)
+
