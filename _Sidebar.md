@@ -32,7 +32,7 @@
 
 
 **UML Diagrams**
-[Use-case diagram](https://github.com/sahar-avsh/SWE-599/wiki/Use-case-Diagram)
+* [Use-case diagram](https://github.com/sahar-avsh/SWE-599/wiki/Use-case-Diagram)
 
 
 ***
