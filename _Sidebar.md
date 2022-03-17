@@ -20,6 +20,7 @@
 * [Preliminary requirements](https://github.com/sahar-avsh/SWE-599/wiki/Preliminary-requirements)
 * [Must Have requirements](https://github.com/sahar-avsh/SWE-599/wiki/Must-Have-Requirements)
 * [Good to Have requirements](https://github.com/sahar-avsh/SWE-599/wiki/Good-to-Have-Requirements)
+* [Final Requirements](https://github.com/sahar-avsh/SWE-599/wiki/Final-Requirements)
 
 
 ***
