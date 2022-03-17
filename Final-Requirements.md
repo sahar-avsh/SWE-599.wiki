@@ -16,7 +16,7 @@
 * User shall enter Username and Password in order to login
 * User shall get an error in case of typing invalid usernames or password
 
-## Learning platform
+## Deck
 
 ***
 
@@ -66,7 +66,7 @@
 * People shall be able to follow each other
 * there shall be a following page to see the friends name and check on their progress and activities.
 
-## Learning Platform
+## Deck
 
 ***
 
