@@ -14,6 +14,7 @@
 
 * User shall be able to log in to the website
 * User shall enter Username and Password in order to login
+* User shall get an error in case of typing invalid usernames or password
 
 ## Learning platform
 
