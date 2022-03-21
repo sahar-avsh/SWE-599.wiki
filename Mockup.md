@@ -10,7 +10,8 @@
 
 
 ### After logging in, he sees the Home page that can direct him to different pages
-![2](https://user-images.githubusercontent.com/68889066/158999194-37094f5b-6221-4cba-9c06-95dff489c65f.jpg)
+![6](https://user-images.githubusercontent.com/68889066/159222235-fd510de4-1d25-4739-b06f-ac3b63d512ee.jpg)
+)
 
 ***
 
