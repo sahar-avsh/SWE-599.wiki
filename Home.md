@@ -11,6 +11,8 @@ Project is about a website for people who want to track their learning from diff
 
 ### Development procedure
 
+<img src="https://user-images.githubusercontent.com/68889066/161266514-086ea16e-ed73-4dbe-b0fd-d405c2357b08.jpg" width="100" height="70">
+
 ***
 
 * First step is about eliciting the **requirements** which is the most crucial step.
