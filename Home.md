@@ -2,7 +2,7 @@ Welcome to the SWE-599 wiki!
 
 ### Project Description
 
-![description](https://user-images.githubusercontent.com/68889066/161264684-3f1a22d0-a51d-414d-aa67-6f5c157f1338.jpg)
+<img src="https://user-images.githubusercontent.com/68889066/161265179-ac147889-85ec-437e-a88a-2581157452c0.jpg" width="100" height="70">
 
 
 ***
