@@ -1,7 +1,7 @@
 # Sequence diagrams
 
 
-<img width="950" alt="login" src="https://user-images.githubusercontent.com/68889066/158812204-a8cb91b8-28c5-4c4c-8d01-f035d9c9bbd9.png">
+<img width="950" alt="login" src="https://user-images.githubusercontent.com/68889066/161320314-b207d261-a96c-4dd7-b942-1b4300cd64dc.jpg">
 
 
 ***
