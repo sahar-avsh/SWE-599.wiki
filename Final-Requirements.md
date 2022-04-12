@@ -1,39 +1,47 @@
 # Final Requirements(Must Have)
 
-## Sign up 
+## 1.Sign up 
 
 ***
 
-* User shall be able to sign up to the website
-* User shall add Name Surname Username and Password in order to Sign up
+**1.1**  User shall be able to sign up to the website
+
+**1.2**  User shall add Name Surname Username and Password in order to Sign up
 
 
-## Log in 
-
-***
-
-* User shall be able to log in to the website
-* User shall enter Username and Password in order to login
-* User shall get an error in case of typing invalid usernames or password
-
-## Deck
+## 2.Log in 
 
 ***
 
-* User shall be able to create learning decks
-* User shall be able to set the name for the learning deck
-* User shall be able to attach all types of online resources to the deck
-* User shall be able to upload all types of resources to the deck
-* User shall be able to categorize the resources
-* User shall be able to invite other people to their deck
+**2.1**  User shall be able to log in to the website
 
-## Q&A Page
+**2.2**  User shall enter Username and Password in order to login
+
+**2.3**  User shall get an error in case of typing invalid usernames or password
+
+## 3.Deck
 
 ***
 
-* There shall be page for users to ask questions about their learning subject
-* It shall have a feature for attaching resources
-* Users shall be able to answer the asked questions
+**3.1**  User shall be able to create learning decks
+
+**3.2**  User shall be able to set the name for the learning deck
+
+**3.3**  User shall be able to attach all types of online resources to the deck
+
+**3.4**  User shall be able to upload all types of resources to the deck
+
+**3.5**  User shall be able to categorize the resources
+
+**3.6**  User shall be able to invite other people to their deck
+
+## 4.Q&A Page
+
+***
+
+**4.1**  There shall be page for users to ask questions about their learning subject
+**4.2**  It shall have a feature for attaching resources
+**4.3**  Users shall be able to answer the asked questions
 
 
 
