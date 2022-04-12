@@ -19,6 +19,8 @@
 
 **2.3**  User shall get an error in case of typing invalid usernames or password
 
+**2.4** User shall be able to restart password in case of forgetting
+
 ## 3.Deck
 
 ***
@@ -53,6 +55,7 @@
 
 
 # Final Requirements(Good to Have)
+
 
 ## Log in
 
