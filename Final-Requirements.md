@@ -92,21 +92,21 @@
 
 ***
 
-**4.2**  User shall be able to add a description for each resource
+**4.1**  User shall be able to add a description for each resource
 
-**4.3**  User shall be able to leave comments about each resource
+**4.2**  User shall be able to leave comments about each resource
 
-**4.4**  User shall be able to categorize invited users into viewer, commenter, editor
+**4.3**  User shall be able to categorize invited users into viewer, commenter, editor
 
-**4.5**  Viewer shall be able to only see the mindspaces
+**4.4**  Viewer shall be able to only see the mindspaces
 
-**4.6**  Commenter shall be able to leave comments on resources
+**4.5**  Commenter shall be able to leave comments on resources
 
-**4.7**  Editor shall be able to add/remove resources as well as commenting
+**4.6**  Editor shall be able to add/remove resources as well as commenting
 
-**4.8**  User shall be able to add progress for each resource such as finished, not started or percentage of progress(e.g.30%)
+**4.7**  User shall be able to add progress for each resource such as finished, not started or percentage of progress(e.g.30%)
 
-**4.9**  User shall be able to make the mindspaces Public or Private
+**4.8**  User shall be able to make the mindspaces Public or Private
 
 
 
