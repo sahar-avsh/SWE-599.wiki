@@ -40,7 +40,9 @@
 ***
 
 **4.1**  There shall be page for users to ask questions about their learning subject
+
 **4.2**  It shall have a feature for attaching resources
+
 **4.3**  Users shall be able to answer the asked questions
 
 
