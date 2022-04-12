@@ -68,8 +68,11 @@
 ***
 
 **2.1**  User shall have a profile page
+
 **2.2**  User shall be able to add profile picture and bio to the profile page.
+
 **2.3**  User shall be able to modify the profile page.
+
 **2.4**  User shall be able to make the profile, Public or Private
 
 ## 3.Following page
@@ -77,6 +80,7 @@
 ***
 
 **3.1**  People shall be able to follow each other
+
 **3.2**  There shall be a following page to see the friends name and check on their progress and activities.
 
 ## 4.Deck
