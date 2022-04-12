@@ -20,21 +20,21 @@
 **2.3**  User shall get an error in case of typing invalid username or invalid password
 
 
-## 3.Mindspace
+## 3.Deck
 
 ***
 
-**3.1**  User shall be able to create a learning mindspace
+**3.1**  User shall be able to create a learning deck
 
-**3.2**  User shall be able to set a name for the learning mindspace
+**3.2**  User shall be able to set a name for the learning deck
 
-**3.3**  User shall be able to add photos, videos, Pdfs and simply a link of online type to the mindspace
+**3.3**  User shall be able to add photos, videos, Pdfs and simply a link of online type to the deck
 
-**3.4**  User shall be able to upload photos, videos and Pdfs from her/his computer, to the mindspace
+**3.4**  User shall be able to upload photos, videos and Pdfs from her/his computer, to the deck
 
 **3.5**  User shall be able to categorize the resources by her/his desired names
 
-**3.6**  User shall be able to invite other people to her/his learning mindspace
+**3.6**  User shall be able to invite other people to her/his learning deck
 
 
 ## 4.Q&A Page
@@ -43,7 +43,7 @@
 
 **4.1**  Website shall has a page for users to ask questions around any kinds of subjects
 
-**4.2**  User shall be able to attach her/his learning mindspace to her/his question form
+**4.2**  User shall be able to attach her/his learning deck to her/his question form
 
 **4.4**  Users shall be able to answer the asked questions
 
@@ -88,7 +88,7 @@
 
 **3.4**  User shall be able to check followings' learning mindspaces, by clicking on their names
 
-## 4. Mindspace
+## 4. Deck
 
 ***
 
@@ -98,7 +98,7 @@
 
 **4.3**  User shall be able to categorize invited users into viewer, commenter, editor
 
-**4.4**  Viewer shall be able to only see the mindspaces
+**4.4**  Viewer shall be able to only see the deck
 
 **4.5**  Commenter shall be able to leave comments on resources
 
@@ -106,7 +106,7 @@
 
 **4.7**  User shall be able to add progress for each resource such as finished, not started or percentage of progress(e.g.30%)
 
-**4.8**  User shall be able to make the mindspaces Public or Private
+**4.8**  User shall be able to make the decks, Public or Private
 
 
 
